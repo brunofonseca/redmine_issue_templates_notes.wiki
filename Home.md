@@ -1,0 +1,1 @@
+Redmine Issue Templates Notes![INSTALL01](https://github.com/github/training-kit/blob/master/images/professortocat.png)

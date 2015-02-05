@@ -18,45 +18,41 @@ The next image shows the list of templates already created and the features incl
 
 ![INSTALL04](https://github.com/brunofonseca/redmine_issue_templates_notes/blob/master/assets/images/INSTALL04.png)
 
-1. Create New template = 
+1. Create New template = Link this you can create new note templates.
 
-2. Back = 
+2. Back = Back to the listage templates.
 
-3. Type of Tracker = 
+3. Type of Tracker = Describes to which type of task that template was created.
 
-4. Template Name   =
+4. Template Name   = Name given to that template.
 
-5. Plugin Author   =
+5. Plugin Author   = Created from Template (Logged User who created the template).
 
-6. Created on      =
+6. Created on      = Date of template creation.
 
-7. Upadated on     =
+7. Upadated on     = Date of template modification.
 
-8. Active          =
+8. Active          = Indicates whether the template is active for use or not.
 
-9. Ordenation      =
+9. Ordenation      = Here is described the editing options or exclusion of templates.
 
 The following shows the inclusion of a new screen template:
 
 ![INSTALL05](https://github.com/brunofonseca/redmine_issue_templates_notes/blob/master/assets/images/INSTALL05.png)
 
-1. Create New template = 
+1. List templates = Lists the registered templates
 
-2. Back = 
+2. Template Name   = Name given to that template.
 
-3. Type of Tracker = 
+3. Type of Tracker = Select the type of tracker that template.
 
-4. Template Name   =
+4. Description     = This is the field to describe the template content.
 
-5. Plugin Author   =
+5. Active          = Indicates whether the template is active for use or not.
 
-6. Created on      =
+6. Save or Cancel  = Save the template or back to the list page templates.
 
-7. Upadated on     =
-
-8. Active          =
-
-9. Ordenation      =
+7. Preview         = Visualization of preview to this template.
 
 ![INSTALL06](https://github.com/brunofonseca/redmine_issue_templates_notes/blob/master/assets/images/INSTALL06.png)
 
